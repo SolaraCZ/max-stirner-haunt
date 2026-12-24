@@ -15,7 +15,7 @@ Includes Normal, Black, and Pink variants + custom VS screen portrait and boss n
 
 ## Screenshots
 ![Screenshot 1](screenshots/isaac-ng_DeiBA05iSZ.png)
-![Screenshot 2](screenshots/isaac-ng_EeCqStinis.png)
+![Screenshot 2](screenshots/isaac-ng_eeCqStinis.png)
 ![Screenshot 3](screenshots/isaac-ng_HRALdLQ9Kf.png)
 ![Screenshot 4](screenshots/isaac-ng_K2frHsGwv2.png)
 ![Screenshot 5](screenshots/isaac-ng_taMlKhiqcj.png)
