@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Max Stirner over The Haunt</name>
+    <directory>max_stirner_haunt</directory>
+    <id>3862021660</id>
+    <description>Replaces the spook with Max Stirner.
+
+Includes Normal, Black, and Pink variants + custom VS screen. Repentance+</description>
+    <version>1.1</version>
+    <visibility>Public</visibility>
+    <tag id="Bosses"/>
+    <tag id="Graphics"/>
+</metadata>
